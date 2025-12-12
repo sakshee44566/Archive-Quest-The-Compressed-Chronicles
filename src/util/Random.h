@@ -1,0 +1,10 @@
+#pragma once
+
+#include <random>
+
+class Random {
+public:
+    static int range(int min, int max);
+    static bool chance(double probability);
+};
+
